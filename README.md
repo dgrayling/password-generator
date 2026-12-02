@@ -20,3 +20,9 @@ Download `pass` from the [latest release](../../releases/latest), or build it:
 ```sh
 cargo install --path .
 ```
+
+## License
+
+Copyright © 2026 Daniel Grayling. All rights reserved. This is proprietary software: see [LICENSE](LICENSE). It is provided as is, without warranty, and the author accepts no liability for its use.
+
+Passphrase words: [EFF Large Wordlist](https://www.eff.org/dice), © Electronic Frontier Foundation, [CC BY 3.0 US](https://creativecommons.org/licenses/by/3.0/us/).
